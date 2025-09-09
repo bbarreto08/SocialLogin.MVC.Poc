@@ -1,0 +1,6 @@
+services:
+  sociallogin.mvc.poc:
+    image: ${DOCKER_REGISTRY-}socialloginmvcpoc
+    build:
+      context: src
+      dockerfile: Dockerfile
