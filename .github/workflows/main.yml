@@ -1,0 +1,24 @@
+name: .NET v8.0
+
+on: 
+  push:
+
+jobs:
+  build:
+    name: Build App
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .Net 8
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restore packages
+        run: dotnet src/SocialLogin.MVC.Poc.sln
+
+      - name: Build
+        run: dotnet build src/SocialLogin.MVC.Poc.sln --configuration Release --no-restore
