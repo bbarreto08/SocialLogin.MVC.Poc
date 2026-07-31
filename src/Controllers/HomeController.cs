@@ -18,6 +18,11 @@ namespace SocialLogin.MVC.Poc.Controllers
             return View();
         }
 
+        public IActionResult Teste()
+        {
+            return View();
+        }
+
         public IActionResult Privacy()
         {
             return View();
