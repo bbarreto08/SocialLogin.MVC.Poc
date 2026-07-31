@@ -18,7 +18,7 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore packages
-        run: dotnet src/SocialLogin.MVC.Poc.sln
+        run: dotnet restore src/SocialLogin.MVC.Poc.sln
 
       - name: Build
         run: dotnet build src/SocialLogin.MVC.Poc.sln --configuration Release --no-restore
